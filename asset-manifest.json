@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/random-password-generator/static/css/main.b8158348.css",
+    "main.js": "/random-password-generator/static/js/main.95fd7e67.js",
+    "index.html": "/random-password-generator/index.html",
+    "main.b8158348.css.map": "/random-password-generator/static/css/main.b8158348.css.map",
+    "main.95fd7e67.js.map": "/random-password-generator/static/js/main.95fd7e67.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b8158348.css",
+    "static/js/main.95fd7e67.js"
+  ]
+}
